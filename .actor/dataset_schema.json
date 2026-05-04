@@ -1,0 +1,36 @@
+{
+    "actorSpecification": 1,
+    "fields": {
+        "email": {
+            "title": "Email",
+            "type": "string",
+            "description": "The email address that was checked"
+        },
+        "disposable": {
+            "title": "Disposable",
+            "type": "boolean",
+            "description": "Whether the email is from a disposable email service"
+        }
+    },
+    "views": {
+        "overview": {
+            "title": "Results",
+            "transformation": {
+                "fields": ["email", "disposable"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "email": {
+                        "label": "Email Address",
+                        "format": "text"
+                    },
+                    "disposable": {
+                        "label": "Disposable",
+                        "format": "boolean"
+                    }
+                }
+            }
+        }
+    }
+}

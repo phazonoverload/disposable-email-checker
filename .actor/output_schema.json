@@ -1,0 +1,11 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Disposable Email Checker Output",
+    "properties": {
+        "dataset": {
+            "type": "string",
+            "title": "Results Dataset",
+            "template": "{{links.apiDefaultDatasetUrl}}/items"
+        }
+    }
+}

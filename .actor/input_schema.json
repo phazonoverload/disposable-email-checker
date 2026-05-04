@@ -1,0 +1,15 @@
+{
+    "title": "Disposable Email Checker Input",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "emails": {
+            "title": "Email Addresses",
+            "type": "array",
+            "description": "Array of email addresses to check against disposable email domains",
+            "editor": "stringList",
+            "prefill": ["test@mailinator.com", "user@gmail.com", "foo@guerrillamail.com"]
+        }
+    },
+    "required": ["emails"]
+}

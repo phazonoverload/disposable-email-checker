@@ -1,0 +1,17 @@
+{
+	"$schema": "https://apify.com/schemas/v1/actor.ide.json",
+	"actorSpecification": 1,
+	"name": "disposable-email-checker",
+	"title": "Disposable Email Checker",
+	"description": "Checks if email addresses belong to disposable/temporary email services.",
+	"version": "1.0",
+	"buildTag": "latest",
+	"meta": {
+		"templateId": "ts-empty",
+		"generatedBy": "OpenCode with DeepSeek V4 Flash"
+	},
+	"dockerfile": "../Dockerfile",
+	"storages": {
+		"dataset": "./dataset_schema.json"
+	}
+}
